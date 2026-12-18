@@ -3,7 +3,7 @@
 
 A desktop icon organiser for Windows. Keep your desktop clear most of the time, and see everything you have at a glance when you want to.
 
-Curio draws its own icon layer over the wallpaper. Icons live in sets, such as Games or Launchers, and you switch between them from a thin line at the top of the screen.
+Curio draws its own icon layer over the wallpaper. Icons can be sorted into groups, such as Games, Launchers, Work, etc. and you switch between them from a interactive bar at the top of the desktop.
 
 ![Curio on the desktop](docs/screenshots/desktop.jpg)
 
