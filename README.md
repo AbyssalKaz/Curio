@@ -1,9 +1,18 @@
-[README.md](https://github.com/user-attachments/files/36573236/README.md)
+[README.md](https://github.com/user-attachments/files/36574475/README.md)
 # Curio
 
 A desktop icon organiser for Windows. Keep your desktop clear most of the time, and see everything you have at a glance when you want to.
 
 Curio draws its own icon layer over the wallpaper. Icons live in sets, such as Games or Launchers, and you switch between them from a thin line at the top of the screen.
+
+![Curio on the desktop](docs/screenshots/desktop.jpg)
+
+| | |
+| --- | --- |
+| ![Sorter](docs/screenshots/sorter.jpg) | ![Game completion](docs/screenshots/completion.jpg) |
+| The sorter, for putting icons into sets | Achievement progress and completion for every game |
+| ![Folder](docs/screenshots/folder.jpg) | ![Sets](docs/screenshots/sets.jpg) |
+| Folders open in a frosted glass popup | Hover the line at the top to switch sets |
 
 [Download the latest release](https://github.com/AbyssalKaz/Curio/releases/latest)
 
@@ -55,7 +64,8 @@ Curio only goes online to look up artwork and achievement lists, and only sends 
 
 ## Notes
 
-Windows Defender may flag a fresh, unsigned Curio as a false positive. If it does, you can [report it to Microsoft](https://www.microsoft.com/wdsi/filesubmission).
+Windows Defender may flag a freshly built, unsigned Curio as a false positive. If it does, you can [report it to Microsoft](https://www.microsoft.com/wdsi/filesubmission).
+
 
 ## Credits
 User Interface was created using Claude, an AI model made by Anthropic.
